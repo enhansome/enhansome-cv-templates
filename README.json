@@ -188,7 +188,7 @@
             "open_issues": 38,
             "owner": "mszep",
             "repo": "pandoc_resume",
-            "stars": 1778,
+            "stars": 1777,
             "topics": []
           },
           "first_seen": "2026-08-28T11:38:21.738Z"
@@ -215,7 +215,7 @@
             "open_issues": 51,
             "owner": "deedy",
             "repo": "Deedy-Resume",
-            "stars": 5070,
+            "stars": 5071,
             "topics": []
           },
           "first_seen": "2026-08-28T11:38:21.738Z"
@@ -273,7 +273,7 @@
             "open_issues": 11,
             "owner": "liantze",
             "repo": "AltaCV",
-            "stars": 1588,
+            "stars": 1590,
             "topics": []
           },
           "first_seen": "2026-08-28T11:38:21.738Z"
@@ -344,7 +344,7 @@
             "open_issues": 1,
             "owner": "depressiveRobot",
             "repo": "friggeri-cv-a4",
-            "stars": 94,
+            "stars": 95,
             "topics": [
               "friggeri-cv",
               "latex"
@@ -401,7 +401,7 @@
             "open_issues": 1,
             "owner": "saadq",
             "repo": "resumake.io",
-            "stars": 3593,
+            "stars": 3595,
             "topics": [
               "generator",
               "latex",
@@ -421,7 +421,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T08:50:47.315Z",
+    "last_updated": "2026-12-01T16:27:02.937Z",
     "original_repository_info": {
       "archived": false,
       "description": ":page_facing_up: A curated list of awesome CV and resume templates",
